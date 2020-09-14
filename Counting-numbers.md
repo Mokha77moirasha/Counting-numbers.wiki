@@ -1,0 +1,3 @@
+[counting numbers](https://www.ecdhub.com/) is the first step in learning Math. It helps the child to understand that numbers tell us about quantity. Over 1200+ Early Childhood Development Education Content for Kids,Parents and Teachers - Augmented Stories, Zoom Lessons and Certification.
+
+Cartoon Learning Lessons, Humanistic lessons and activities by best handpicked teachers from top schools making lessons, Quizzes, Cognitive Development Creative Content, Virtual Reality Stories and many more coming soon. Contact us today! For More Information Visit Our Website: https://www.ecdhub.com/
